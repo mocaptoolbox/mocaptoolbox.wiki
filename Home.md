@@ -1,4 +1,5 @@
-![](images/media/image1.jpeg){width="2.861111111111111in" height="4.097222222222222in"}
+<img style="float: right;" src="images/media/image1.jpeg">
+
 Copyright © Petri Toiviainen, Birgitta Burger, Martin Hartmann
 
 2008-2022
