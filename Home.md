@@ -24,7 +24,7 @@ Thanks to Dominique de Beul for the providing the bvh parser.
 
 Thanks to JJ Loh for providing a faster version for reading in .c3d files.
 
-Thanks to Kristian Nymoen for providing the function mcmocapgram and the real-time streaming.
+Thanks to Kristian Nymoen for providing [extensions and alternative functions for the Mocap Toolbox](https://github.com/krisny/mct-extras).
 
 Thanks to Roberto Rovegno for contributing to the mcwritetsv function.
 
@@ -33,22 +33,6 @@ Thanks to Erwin Schoonderwaldt for providing the function to read in .mat files 
 Thanks to Federico Visi for providing the mcpqom, mcplotpqom, and mcrepovizz functions and contributing to the mcsort function.
 
 Thanks to Dominique de Beul, Michiel Demey, Frank Desmet, Tommi Himberg, Herbert Jäger, Alexander Refsum Jensenius, Luiz Naveda, Kristian Nymoen, and Erwin Schoonderwaldt for reporting bugs in the toolbox and suggesting improvements.
-
-# Release Notes
-
-For new features and bug fixes done in previous versions, please refer to the releasenotes_v1.6.txt included in the toolbox release.
-
-## Version 1.6
-
-### New functions
-
-mc:
-
-**Bug fixes**
-
-mcfillgaps: doesn[']{dir="rtl"}t crash if only one frame needs to be filled
-
-mc2frontal: returns rotation angles (theta) per frame as well
 
 # Introduction
 
