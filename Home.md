@@ -13,6 +13,7 @@ This manual requires that the user be familiar with the basic features of the Ma
 I would like to thank the [Academy of Finland](https://www.aka.fi/en/) and the [Center for Advanced Study in the Behavioral Sciences](https://casbs.stanford.edu/) at Stanford University for their support.
 
 Stanford, June 1, 2008
+
 Petri Toiviainen
 
 ## Acknowledgments
@@ -33,7 +34,7 @@ Thanks to Dominique de Beul, Michiel Demey, Frank Desmet, Tommi Himberg, Herbert
 
 ## Introduction
 
-The MoCap Toolbox is a Matlab® toolbox that contains functions for the analysis and visualization of motion capture data. It supports the generic .c3d file format, the .tsv data format produced by the Qualisys motion capture system, the .mat file format produced by the Qualisys motion capture system, the .bvh format, and the .wii format produced by the WiiDataCapture software (available at [[www.jyu.fi/music/coe/materials/mocaptoolbox]{.underline}](http://www.jyu.fi/music/coe/materials/mocaptoolbox)).
+The MoCap Toolbox is a Matlab® toolbox that contains functions for the analysis and visualization of motion capture data. It supports the generic .c3d file format, the .tsv data format produced by the Qualisys motion capture system, the .mat file format produced by the Qualisys motion capture system, the .bvh format, and the .wii format produced by the WiiDataCapture software.
 
 To use the toolbox, you need the Matlab software ([[www.mathworks.com]{.underline}](http://www.mathworks.com)). Before using it, the toolbox has to be added in the Matlab path variable. The toolbox should be compatible with most versions of Matlab and most platforms. The latest implementations and developments have been made on Matlab version 8.4 (R2014b) running on Macintosh OS X v10.10.
 
