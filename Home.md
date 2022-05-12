@@ -1,4 +1,4 @@
-<img align="right" width="33%" src="images/media/image1.jpeg">
+<img align="right" src="images/media/image1.jpeg">
 
 Copyright © Petri Toiviainen, Birgitta Burger, Martin Hartmann
 
