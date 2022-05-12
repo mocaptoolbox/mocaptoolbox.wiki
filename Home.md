@@ -55,5 +55,6 @@ Please register to our Google Group to stay informed about new releases, bug rep
 
 The email address to send messages to the group is `mocaptoolbox@googlegroups.com` (requires registration to send).
 
+### Free software
 
 The MoCap Toolbox comes with no warranty. It is free software, and you are welcome to redistribute it under certain conditions. See the file License.txt provided with the toolbox for details of GNU General Public License.
