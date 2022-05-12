@@ -1,4 +1,4 @@
-
+<img align="right" width="33%" src="images/media/image1.jpeg">
 
 Copyright © Petri Toiviainen, Birgitta Burger, Martin Hartmann
 
@@ -9,7 +9,7 @@ University of Jyväskylä, Finland
 This manual provides an introduction and a reference to the MoCap Toolbox, a Matlab® toolbox for the analysis and visualization of Motion Capture data. The toolbox is mainly aimed for the analysis of music-related movement, but might be useful in other areas of study as well. I wrote most of the toolbox and this manual during my sabbatical at the Center for Advanced Study in the Behavioral Sciences at Stanford University in 2007-8.
 
 This manual requires that the user be familiar with the basic features of the Matlab software. Novices in this programming platform are advised to consult the cornucopia of Matlab tutorials available on the Internet. The reader should also be familiar with the basics of mechanics and calculus.
-<img style="float: right;" src="images/media/image1.jpeg">
+
 I would like to thank the [Academy of Finland](https://www.aka.fi/en/) and the [Center for Advanced Study in the Behavioral Sciences](https://casbs.stanford.edu/) at Stanford University for their support.
 
 Stanford, June 1, 2008
