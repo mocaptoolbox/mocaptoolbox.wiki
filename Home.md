@@ -48,8 +48,6 @@ To use all the functions in the MoCap Toolbox, the following toolboxes must be i
 
 For reading in .bvh files: [MATLAB Motion Capture Toolbox](http://inverseprobability.com/mocap/index.html) and [MATLAB Ndlutil Toolbox](https://github.com/lawrennd/ndlutil)
 
-The MoCap Toolbox comes with no warranty. It is free software, and you are welcome to redistribute it under certain conditions. See the file License.txt provided with the toolbox for details of GNU General Public License.
-
 ### Google Group
 Please register to our Google Group to stay informed about new releases, bug reports, and bug fixes. It also serves as a general discussion board for users, so feel free to post anything motion capture- and toolbox-related that might be of interest to other users and developers.
 
@@ -57,3 +55,5 @@ Please register to our Google Group to stay informed about new releases, bug rep
 
 The email address to send messages to the group is `mocaptoolbox@googlegroups.com` (requires registration to send).
 
+
+The MoCap Toolbox comes with no warranty. It is free software, and you are welcome to redistribute it under certain conditions. See the file License.txt provided with the toolbox for details of GNU General Public License.
