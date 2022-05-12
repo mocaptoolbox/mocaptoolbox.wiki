@@ -16,22 +16,6 @@ Stanford, June 1, 2008
 
 Petri Toiviainen
 
-## Acknowledgments
-
-Thanks to Dominique de Beul for the providing the bvh parser.
-
-Thanks to JJ Loh for providing a faster version for reading in .c3d files.
-
-Thanks to Kristian Nymoen for providing [extensions and alternative functions for the Mocap Toolbox](https://github.com/krisny/mct-extras).
-
-Thanks to Roberto Rovegno for contributing to the mcwritetsv function.
-
-Thanks to Erwin Schoonderwaldt for providing the function to read in .mat files (exported from QTM).
-
-Thanks to Federico Visi for providing the mcpqom, mcplotpqom, and mcrepovizz functions and contributing to the mcsort function.
-
-Thanks to Dominique de Beul, Michiel Demey, Frank Desmet, Tommi Himberg, Herbert Jäger, Alexander Refsum Jensenius, Luiz Naveda, Kristian Nymoen, and Erwin Schoonderwaldt for reporting bugs in the toolbox and suggesting improvements.
-
 ## Introduction
 
 The MoCap Toolbox is a Matlab® toolbox that contains functions for the analysis and visualization of motion capture data. It supports the generic .c3d file format, the .tsv data format produced by the Qualisys motion capture system, the .mat file format produced by the Qualisys motion capture system, the .bvh format, and the .wii format produced by the [WiiDataCapture](https://github.com/mocaptoolbox/WiiDataCapture) software.
@@ -58,3 +42,19 @@ The email address to send messages to the group is `mocaptoolbox@googlegroups.co
 ### Free software
 
 The MoCap Toolbox comes with no warranty. It is free software, and you are welcome to redistribute it under certain conditions. See the file License.txt provided with the toolbox for details of GNU General Public License.
+
+## Acknowledgments
+
+Thanks to Dominique de Beul for the providing the bvh parser.
+
+Thanks to JJ Loh for providing a faster version for reading in .c3d files.
+
+Thanks to Kristian Nymoen for providing [extensions and alternative functions for the Mocap Toolbox](https://github.com/krisny/mct-extras).
+
+Thanks to Roberto Rovegno for contributing to the mcwritetsv function.
+
+Thanks to Erwin Schoonderwaldt for providing the function to read in .mat files (exported from QTM).
+
+Thanks to Federico Visi for providing the mcpqom, mcplotpqom, and mcrepovizz functions and contributing to the mcsort function.
+
+Thanks to Dominique de Beul, Michiel Demey, Frank Desmet, Tommi Himberg, Herbert Jäger, Alexander Refsum Jensenius, Luiz Naveda, Kristian Nymoen, and Erwin Schoonderwaldt for reporting bugs in the toolbox and suggesting improvements.
