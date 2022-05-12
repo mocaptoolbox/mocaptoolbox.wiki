@@ -24,11 +24,11 @@ To use the toolbox, you need the [Matlab](http://www.mathworks.com) software. Be
 
 To use all the functions in the MoCap Toolbox, the following toolboxes must be included in Matlab\'s path:
 
-[Signal Processing Toolbox](https://se.mathworks.com/products/signal.html)
+- [Signal Processing Toolbox](https://se.mathworks.com/products/signal.html)
 
-[FastICA](http://www.cis.hut.fi/projects/ica/fastica/) Package(for mcicaproj)
+- [FastICA](http://www.cis.hut.fi/projects/ica/fastica/) Package(for mcicaproj)
 
-[Periodicity Toolbox](http://eceserv0.ece.wisc.edu/~sethares/downloadper.html) (for mcsethares)
+- [Periodicity Toolbox](http://eceserv0.ece.wisc.edu/~sethares/downloadper.html) (for mcsethares)
 
 For reading in .bvh files: [MATLAB Motion Capture Toolbox](http://inverseprobability.com/mocap/index.html) and [MATLAB Ndlutil Toolbox](https://github.com/lawrennd/ndlutil)
 
