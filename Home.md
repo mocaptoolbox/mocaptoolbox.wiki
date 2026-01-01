@@ -2,7 +2,7 @@
 
 Copyright © Petri Toiviainen, Birgitta Burger, Martin Hartmann
 
-2008-2024
+2008-2025
 
 University of Jyväskylä, Finland
 
